@@ -12,6 +12,6 @@ Um Camel mit maven zu kompilieren wird folgende Lib benötigt:
     	<version>2.18.1</version>
     </dependency>
 
-Bitte darauf achten, dass ihr euch an das Protokoll haltet.. Sudoku ist ein Array.
+Bitte darauf achten, dass ihr euch an das Protokoll haltet.. Sudoku ist ein Array, GUID eine GUID.
 
 Ping/Pong ist noch nicht implementiert. (Stand 17.01)
