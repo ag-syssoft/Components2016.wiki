@@ -1,4 +1,5 @@
 # ZMQ
+Die Übertragung per ZMQ erfordert Freigabe von Port 5554 auf Brokerseite.
 Für den Kontakt per zmq sind folgende Dependencies erforderlich:
 ```
 <dependency>
