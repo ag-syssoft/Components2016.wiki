@@ -16,7 +16,7 @@ Für den Kontakt per zmq sind folgende Dependencies erforderlich:
 
 Die JARs (akka und typsafe/config) werden von Maven aufgrund der camel-zeromq dependency automatisch hinzugefügt. Die heruntergeladenen JARs (ZIPs) waren bei uns fehlerhaft (getestet mit 7zip), wesshalb der Build nicht funktionierte.
 In diesem Fall stehen die Bibliotheken hier zum Download bereit:
-[LKoll.de/sudokuJARs](LKoll.de/sudokuJARs)
+[LKoll.de/sudokuJARs](http://lkoll.de/sudokuJARs)
 
 
 # REST
