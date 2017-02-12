@@ -1,3 +1,25 @@
+# ZMQ
+Für den Kontakt per zmq sind folgende Dependencies erforderlich:
+```
+<dependency>
+	<groupId>org.zeromq</groupId>
+	<artifactId>jeromq</artifactId>
+	<version>0.3.6</version>
+</dependency>
+
+<dependency>
+	<groupId>org.apache-extras.camel-extra</groupId>
+	<artifactId>camel-zeromq</artifactId>
+	<version>2.15.0</version>
+</dependency>
+```
+
+Die JARs (akka und typsafe/config) werden von Maven aufgrund der camel-zeromq dependency automatisch hinzugefügt. Die heruntergeladenen JARs (ZIPs) waren bei uns fehlerhaft (getestet mit 7zip), wesshalb der Build nicht funktionierte.
+In diesem Fall stehen die Bibliotheken hier zum Download bereit:
+[LKoll.de/sudokuJARs](LKoll.de/sudokuJARs)
+
+
+# REST
 Der Generator bietet einen RESTful Service unter dem Pfad `/api/` an. 
 
 Folgende Dependency ist erforderlich:
